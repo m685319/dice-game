@@ -11,14 +11,20 @@ public class Main {
 
         System.out.println("Угадай число от 1 до 100");
 
-        int userNumber = scanner.nextInt();
+        int userNumber;
 
-        if (userNumber == game.getSecretNumber()) {
-            System.out.println("Ты угадал!");
-        } else if (userNumber < game.getSecretNumber()) {
-            System.out.println("Я сам в шоке, но, загаданное число больше, брат");
-        } else {
-            System.out.println("Не ожидал от тебя такого. Загаданное число меньше, брат");
+        while (true) {
+
+            userNumber = scanner.nextInt();
+
+            if (userNumber == game.getSecretNumber()) {
+                System.out.println("Ты угадал!");
+                break;
+            } else if (userNumber < game.getSecretNumber()) {
+                System.out.println("Я сам в шоке, но, загаданное число больше, брат");
+            } else {
+                System.out.println("Не ожидал от тебя такого. Загаданное число меньше, брат");
+            }
         }
     }
 }
